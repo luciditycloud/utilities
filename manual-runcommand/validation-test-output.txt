@@ -1,0 +1,54 @@
+test_404_never_resubmits (test_collector.CollectorTests.test_404_never_resubmits) ... ok
+test_accepted_but_timed_out_put_is_not_resubmitted (test_collector.CollectorTests.test_accepted_but_timed_out_put_is_not_resubmitted) ... SUBMIT test-vm VOLUME_DETAILS attempt 1
+WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_archive_contains_checkpoints_and_no_lock (test_collector.CollectorTests.test_archive_contains_checkpoints_and_no_lock) ... ok
+test_audit_never_submits (test_collector.CollectorTests.test_audit_never_submits) ... ok
+test_corrupt_cached_raw_is_not_accepted_as_success (test_collector.CollectorTests.test_corrupt_cached_raw_is_not_accepted_as_success) ... SUBMIT test-vm VOLUME_DETAILS attempt 1
+WAIT test-vm VOLUME_DETAILS Succeeded
+WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_duplicate_sentinel_rejected (test_collector.CollectorTests.test_duplicate_sentinel_rejected) ... ok
+test_empty_required_section_rejected (test_collector.CollectorTests.test_empty_required_section_rejected) ... ok
+test_guest_stderr_rejected (test_collector.CollectorTests.test_guest_stderr_rejected) ... ok
+test_immutable_payload_change_blocks_resume (test_collector.CollectorTests.test_immutable_payload_change_blocks_resume) ... ok
+test_invalid_volume_capacity_rejected (test_collector.CollectorTests.test_invalid_volume_capacity_rejected) ... ok
+test_linux_capacity_validated (test_collector.CollectorTests.test_linux_capacity_validated) ... ok
+test_missing_checkpoint_and_missing_remote_never_submits (test_collector.CollectorTests.test_missing_checkpoint_and_missing_remote_never_submits) ... ok
+test_missing_checkpoint_is_retrieved_without_put (test_collector.CollectorTests.test_missing_checkpoint_is_retrieved_without_put) ... WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_missing_exit_code_rejected (test_collector.CollectorTests.test_missing_exit_code_rejected) ... ok
+test_output_lock_excludes_second_process (test_collector.CollectorTests.test_output_lock_excludes_second_process) ... ok
+test_pilot_then_parallel_resume_completes_remaining_vms (test_collector.CollectorTests.test_pilot_then_parallel_resume_completes_remaining_vms) ... ok
+test_provisioning_success_is_not_guest_success (test_collector.CollectorTests.test_provisioning_success_is_not_guest_success) ... ok
+test_raw_rebuilds_lost_completion_marker (test_collector.CollectorTests.test_raw_rebuilds_lost_completion_marker) ... SUBMIT test-vm VOLUME_DETAILS attempt 1
+WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_recover_missing_remote_is_not_cancellation (test_collector.CollectorTests.test_recover_missing_remote_is_not_cancellation) ... ok
+test_recover_run_retrieves_and_never_puts (test_collector.CollectorTests.test_recover_run_retrieves_and_never_puts) ... WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_remote_payload_mismatch_rejected (test_collector.CollectorTests.test_remote_payload_mismatch_rejected) ... ok
+test_retry_attempt_limit_is_enforced (test_collector.CollectorTests.test_retry_attempt_limit_is_enforced) ... WAIT test-vm VOLUME_DETAILS Failed
+ok
+test_running_operation_never_retries (test_collector.CollectorTests.test_running_operation_never_retries) ... WAIT test-vm VOLUME_DETAILS Running
+ok
+test_scope_change_blocks_resume (test_collector.CollectorTests.test_scope_change_blocks_resume) ... ok
+test_stopped_vm_does_not_submit_planned_sections_on_resume (test_collector.CollectorTests.test_stopped_vm_does_not_submit_planned_sections_on_resume) ... ok
+test_stopped_vm_never_gets_a_controlled_retry_submission (test_collector.CollectorTests.test_stopped_vm_never_gets_a_controlled_retry_submission) ... WAIT test-vm VOLUME_DETAILS Failed
+ok
+test_subscription_file_rejects_inaccessible_scope (test_collector.CollectorTests.test_subscription_file_rejects_inaccessible_scope) ... ok
+test_success_resume_uses_no_azure_calls (test_collector.CollectorTests.test_success_resume_uses_no_azure_calls) ... SUBMIT test-vm VOLUME_DETAILS attempt 1
+WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_terminal_failure_retries_only_with_explicit_switch (test_collector.CollectorTests.test_terminal_failure_retries_only_with_explicit_switch) ... WAIT test-vm VOLUME_DETAILS Failed
+WAIT test-vm VOLUME_DETAILS Failed
+SUBMIT test-vm VOLUME_DETAILS attempt 2
+WAIT test-vm VOLUME_DETAILS Succeeded
+ok
+test_truncation_rejected (test_collector.CollectorTests.test_truncation_rejected) ... ok
+test_valid_windows_volume (test_collector.CollectorTests.test_valid_windows_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.336s
+
+OK
