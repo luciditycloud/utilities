@@ -1,0 +1,2 @@
+# Copy to subscription_ids.txt. Add one approved subscription GUID per line.
+# Blank lines and comments are ignored. No customer scope is preloaded.

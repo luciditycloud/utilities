@@ -1,0 +1,86 @@
+{
+  "Windows": [
+    {
+      "name": "LOGICAL_DRIVE_CAPACITY",
+      "file": "Windows_LOGICAL_DRIVE_CAPACITY.ps1",
+      "json": true
+    },
+    {
+      "name": "PARTITION_MAPPING",
+      "file": "Windows_PARTITION_MAPPING.ps1",
+      "json": true
+    },
+    {
+      "name": "PHYSICAL_DISK_METADATA",
+      "file": "Windows_PHYSICAL_DISK_METADATA.ps1",
+      "json": true
+    },
+    {
+      "name": "STORAGE_POOL_STRUCTURE",
+      "file": "Windows_STORAGE_POOL_STRUCTURE.ps1",
+      "json": true
+    },
+    {
+      "name": "VOLUME_DETAILS",
+      "file": "Windows_VOLUME_DETAILS.ps1",
+      "json": true
+    },
+    {
+      "name": "PARTITION_DETAILS",
+      "file": "Windows_PARTITION_DETAILS.ps1",
+      "json": true
+    },
+    {
+      "name": "DISK_DETAILS",
+      "file": "Windows_DISK_DETAILS.ps1",
+      "json": true
+    },
+    {
+      "name": "VIRTUAL_DISK_BACKING",
+      "file": "Windows_VIRTUAL_DISK_BACKING.ps1",
+      "json": true
+    },
+    {
+      "name": "OS_VERSION",
+      "file": "Windows_OS_VERSION.ps1",
+      "json": true
+    }
+  ],
+  "Linux": [
+    {
+      "name": "FILESYSTEM_UTILIZATION",
+      "file": "Linux_FILESYSTEM_UTILIZATION.sh",
+      "json": false
+    },
+    {
+      "name": "BLOCK_DEVICE_MAPPING",
+      "file": "Linux_BLOCK_DEVICE_MAPPING.sh",
+      "json": false
+    },
+    {
+      "name": "DEVICE_DETAILS_JSON",
+      "file": "Linux_DEVICE_DETAILS_JSON.sh",
+      "json": true
+    },
+    {
+      "name": "AZURE_LUN_LINKS",
+      "file": "Linux_AZURE_LUN_LINKS.sh",
+      "json": false
+    },
+    {
+      "name": "DISK_SERIALS_AND_MOUNT_STATUS",
+      "file": "Linux_DISK_SERIALS_AND_MOUNT_STATUS.sh",
+      "json": false
+    },
+    {
+      "name": "BTRFS_DEVICE_USAGE",
+      "file": "Linux_BTRFS_DEVICE_USAGE.sh",
+      "json": false
+    },
+    {
+      "name": "OS_VERSION",
+      "file": "Linux_OS_VERSION.sh",
+      "json": false
+    }
+  ]
+}
